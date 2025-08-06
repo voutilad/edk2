@@ -18,5 +18,6 @@ Source/C/bin/
 Source/C/libs/
 Bin/Win32
 Bin/Win64
+Bin/OpenBSD*
 Lib
-BaseToolsBuild/
+BaseToolsBuild/
